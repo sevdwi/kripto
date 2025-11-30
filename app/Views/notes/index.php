@@ -2,17 +2,25 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>CRUD XOR - Daftar Catatan</title>
+    <title>CRUD XOR - Sevan</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
 
 <div class="container py-4">
+    <div class="mb-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h1 class="h3 mb-0">Simulasi CRUD + Stream XOR (CodeIgniter 4)</h1>
+        <h1 class="h3 mb-0">Simulasi CRUD + Stream XOR (CodeIgniter 4)</h1> <br>
         <a href="<?= site_url('notes/create') ?>" class="btn btn-primary">
             + Tambah Catatan
         </a>
+    </div>
+        <h3>
+        Nama : Sevan Dwi Kusuma
+        </h3>
+        <h3>
+        NIM : 240401020066
+        </h3>
     </div>
 
     <?php if (session()->getFlashdata('message')): ?>
